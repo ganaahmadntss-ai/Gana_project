@@ -1,0 +1,1 @@
+TASKS_DATASTORE = {1: {"id": 1,"title": "Study FastAPI","description": "Learn API","is_completed": False}}
